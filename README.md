@@ -33,7 +33,7 @@ I had ideas I couldn't build on my own, and that always bothered me. With the he
 3. Open **System Settings → Privacy & Security**, scroll down to **Security** and click **Open Anyway**. The button stays there for about an hour after you try to open the app.
 4. Confirm that you want to open it and enter your Mac password.
 
-You only do this once. More answers are in [Questions and problems](docs/FAQ.md). Apple explains it [here](https://support.apple.com/guide/mac-help/open-a-mac-app-from-an-unidentified-developer-mh40616/mac).
+You only do this once. Apple explains it [here](https://support.apple.com/guide/mac-help/open-a-mac-app-from-an-unidentified-developer-mh40616/mac). More answers are in [Questions and problems](docs/FAQ.md).
 
 On the first launch Aftermovie downloads its models, 13.8 GB in total. You can pause, or quit and come back later: it continues where it stopped. After that it works offline.
 
