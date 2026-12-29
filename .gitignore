@@ -1,0 +1,11 @@
+# Local OS/editor/compiler artifacts.
+.DS_Store
+__pycache__/
+*.py[cod]
+*.xcodeproj/xcuserdata/
+*.xcworkspace/xcuserdata/
+*.xcuserstate
+/DerivedData/
+/.build/
+*.log
+*.xcresult/

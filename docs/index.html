@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Aftermovie for Mac</title>
+<meta name="claude:search" content="Product page for Aftermovie, a free Mac app that turns a folder of photos and videos into a short aftermovie cut to music. Shows real screenshots of the app window, the five styles, system requirements, install steps, music and model licenses, and photo credits. Dark page with a coral band, in the look of the app. Also called a landing page or app website.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Turn photos and videos from your party, vacation or concert into a short aftermovie, cut to music. Everything runs on your Mac.">
+<meta property="og:title" content="Aftermovie for Mac">
+<meta property="og:description" content="Turn photos and videos from your party, vacation or concert into a short aftermovie, cut to music. Everything runs on your Mac.">
+<meta property="og:image" content="https://artaxdj-bit.github.io/Aftermovie/start.webp">
+<link rel="icon" href="icon.png">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@800&display=swap">
+<style>
+:root{color-scheme:dark;--bg:#17181d;--ink:#fff;--dim:#b9b8be;--line:#34353c;--coral:#ff5b45}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:24px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;overflow-x:clip}
+header,section,footer{padding:clamp(44px,6vw,88px) max(5vw,20px)}
+header>*,section>*,footer>*{max-width:1240px;margin-inline:auto}
+h1,h2,h3,p,ul,ol,dl,dd{margin-block:0}
+figure{margin:0}
+h1,h2,dt{font-family:Archivo,"Helvetica Neue",Arial,sans-serif;font-weight:800;letter-spacing:-.02em;line-height:1.05;text-wrap:balance}
+h1{font-size:clamp(32px,4.3vw,54px);max-width:21ch}
+h2{font-size:clamp(29px,3.6vw,44px)}
+h3{font-size:19px;line-height:1.3;margin-bottom:4px}
+p,li{max-width:62ch}
+img{display:block;width:100%;height:auto}
+a{color:inherit;text-underline-offset:3px;text-decoration-thickness:1px}
+a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:3px solid var(--coral);outline-offset:3px;border-radius:4px}
+.dim{color:var(--dim)}
+nav{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:4px 28px}
+nav img{width:172px}
+nav div{display:flex;gap:26px}
+nav div a{padding:10px 0;text-decoration:none}
+nav div a:hover{text-decoration:underline}
+header{padding-top:22px;padding-bottom:0}
+.intro{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:24px 56px;align-items:end;padding-block:clamp(36px,5vw,68px) clamp(28px,3.5vw,48px)}
+.intro p+p{margin-top:12px}
+h1+p{margin-top:28px}
+.get{display:inline-flex;align-items:center;gap:12px;background:var(--coral);color:var(--bg);font:800 24px/1 Archivo,"Helvetica Neue",Arial,sans-serif;letter-spacing:-.01em;border-radius:99px;padding:21px 34px;text-decoration:none;white-space:nowrap}
+.get:hover{background:#ff7360}
+.get svg{width:24px;fill:none;stroke:currentColor;stroke-width:3.6;stroke-linecap:round;stroke-linejoin:round}
+.window{border-radius:1.2%/2.1%;box-shadow:0 0 0 1px var(--line)}
+.steps{display:grid;grid-template-columns:minmax(0,1.191fr) minmax(0,1fr);gap:36px;margin-top:36px}
+.wide{grid-column:1/-1}
+figure img:not(.window){border-radius:18px;border:1px solid var(--line)}
+figcaption{padding-top:16px}
+figcaption p{color:var(--dim)}
+#styles{border-top:1px solid var(--line)}
+.lead{margin-top:14px;color:var(--dim)}
+dl{margin-top:28px}
+dl div{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:4px 36px;align-items:baseline;padding:16px 0;border-top:1px solid var(--line)}
+dt{font-size:clamp(27px,3.6vw,44px)}
+dd{margin:0;font-size:19px}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px 56px}
+.two p+p{margin-top:14px}
+.coral{background:var(--coral);color:var(--bg)}
+.coral :focus-visible{outline-color:var(--bg)}
+.coral p{font-size:19px}
+ul,ol{padding-left:1.2em}
+li+li{margin-top:8px}
+li::marker{color:var(--coral);font-weight:700}
+h2+ul,h2+ol,h2+p{margin-top:20px}
+.note{margin-top:20px;color:var(--dim)}
+.rule{border-top:1px solid var(--line)}
+footer{border-top:1px solid var(--line);font-size:15px;color:var(--dim)}
+footer .two{align-items:start}
+footer h3{color:var(--ink);font-size:17px}
+footer li+li{margin-top:5px}
+details{margin-top:36px;border-top:1px solid var(--line);padding-top:8px}
+summary{cursor:pointer;color:var(--ink);padding:10px 0}
+details ul{columns:2;column-gap:56px;margin-top:12px}
+details li{break-inside:avoid;overflow-wrap:anywhere}
+.end{max-width:1240px;margin-top:32px;color:var(--ink)}
+@media(max-width:760px){
+.intro,.steps,.two{grid-template-columns:minmax(0,1fr)}
+dl div{grid-template-columns:minmax(0,1fr)}
+details ul{columns:1}
+/* On a phone the finished aftermovie shows without the chat, so the buttons stay readable. */
+.wide .window{border-radius:14px;aspect-ratio:1.21;object-fit:cover;object-position:left}
+nav{column-gap:12px}nav img{width:130px}nav div{gap:16px}
+}
+</style>
+</head>
+<body>
+<header>
+<nav aria-label="Main"><a href="#top" id="top"><img src="logo-dark.svg" width="1174" height="256" alt="Aftermovie"></a><div><a href="#styles">Styles</a><a href="#install">Install</a><a href="https://github.com/artaxdj-bit/Aftermovie">GitHub</a></div></nav>
+<div class="intro">
+<div>
+<h1>Turn photos and videos from your party, vacation or concert into a short aftermovie</h1>
+<p><a class="get" href="https://github.com/artaxdj-bit/Aftermovie/releases/latest/download/Aftermovie.dmg"><svg viewBox="0 0 26 26" aria-hidden="true"><path d="M13 3v13M6.500 10.500 13 17l6.500-6.500M3.500 23h19"/></svg>Download for Mac</a></p>
+</div>
+<div>
+<p>An aftermovie is a short video of the best moments, cut to music. Drop in your photos and videos, say what you want, and the app makes one.</p>
+<p>Music is built in, or use any track of your own. Everything runs on your Mac.</p>
+<p class="dim">Version 0.9, free, source available. Needs macOS 27, Apple silicon and 24 GB of memory.</p>
+</div>
+</div>
+<img class="window" src="start.webp" width="2560" height="1480" alt="The start screen of Aftermovie: a fan of holiday photos, the words Drop your photos and videos, and the Choose files button">
+</header>
+
+<section id="make">
+<h2>Make your aftermovie</h2>
+<div class="steps">
+<figure><img loading="lazy" src="folder.webp" width="1400" height="1009" alt="Holiday photos in the Aftermovie window"><figcaption><h3>Drop in a folder</h3><p>Up to 500 photos and videos. Your original files are never changed.</p></figcaption></figure>
+<figure><img loading="lazy" src="chat.webp" width="736" height="632" alt="The chat asks what you want and suggests a few requests"><figcaption><h3>Say what you want</h3><p>You can write while it is still looking through your files. If the aftermovie comes out shorter than you asked, the app tells you.</p></figcaption></figure>
+<figure class="wide"><img class="window" loading="lazy" src="movie.webp" width="2560" height="1480" alt="The Aftermovie window: a finished holiday aftermovie in the player, its shots and music on the timeline, and the chat on the right"><figcaption><h3>Watch it, then save or share</h3><p>Don’t like a shot? Remove it. Want a different aftermovie? Write a new request, and the app makes another. You get an MP4, 720p at 30 fps.</p></figcaption></figure>
+</div>
+</section>
+
+<section id="styles">
+<div><h2>Five styles</h2><p class="lead">Aftermovie picks one from your words, or you can choose it yourself.</p></div>
+<dl>
+<div><dt>Story</dt><dd>The story of your trip, with several photos on screen</dd></div>
+<div><dt>Romance</dt><dd>Slow and warm, shots melt into each other</dd></div>
+<div><dt>Cinema</dt><dd>A calm pace, like a film</dd></div>
+<div><dt>Drive</dt><dd>Fast cuts on the beat</dd></div>
+<div><dt>Celebration</dt><dd>A flash, and the moment freezes</dd></div>
+</dl>
+</section>
+
+<section class="coral">
+<div class="two">
+<h2>Your photos and videos are not uploaded anywhere</h2>
+<div>
+<p>Everything happens on your Mac: looking through your files, choosing the shots, cutting and saving the aftermovie. No account, no cloud.</p>
+</div>
+</div>
+</section>
+
+<section id="install">
+<div class="two">
+<div>
+<h2>What you need</h2>
+<ul>
+<li>A Mac with Apple silicon and 24 GB of memory</li>
+<li>macOS 27</li>
+<li>About 16 GB of free disk space for the models</li>
+<li>Internet for the first launch only</li>
+</ul>
+<p class="note">On the first launch Aftermovie downloads its models, 13.8 GB in total. You can pause, or quit and come back later: it continues where it stopped. After that it works offline.</p>
+</div>
+<div>
+<h2>Install</h2>
+<ol>
+<li><a href="https://github.com/artaxdj-bit/Aftermovie/releases/latest/download/Aftermovie.dmg">Download Aftermovie.dmg</a>, open it and drag Aftermovie to your Applications folder.</li>
+<li>Open Aftermovie from Applications. macOS will block it the first time, because the app is not notarized by Apple.</li>
+<li>Open <b>System Settings → Privacy &amp; Security</b>, scroll down to <b>Security</b> and click <b>Open Anyway</b>. The button stays there for about an hour.</li>
+<li>Confirm and enter your Mac password.</li>
+</ol>
+<p class="note">You only do this once. <a href="https://support.apple.com/guide/mac-help/open-a-mac-app-from-an-unidentified-developer-mh40616/mac">Apple explains it here</a>.</p>
+</div>
+</div>
+</section>
+
+<section class="rule">
+<div class="two">
+<div>
+<h2>Why I made it</h2>
+<p>I had ideas I couldn’t build on my own, and that always bothered me. With the help of AI, Claude and ChatGPT, I can finally make them real.</p>
+<p>For years I have used things people built and shared for free. This is my way of giving something back.</p>
+</div>
+<div>
+<h2>Coming soon</h2>
+<ul>
+<li>Edit a finished aftermovie with words</li>
+<li>Mix styles</li>
+<li>Export in higher resolution than 720p, and in HDR</li>
+<li>A version for Macs with 16 GB of memory</li>
+</ul>
+</div>
+</div>
+</section>
+
+<footer>
+<div class="two">
+<div>
+<h3>Thank you</h3>
+<p>Aftermovie stands on the work of the teams behind <a href="https://huggingface.co/google/gemma-4-12B-it">Gemma</a>, <a href="https://github.com/apple/ml-fastvlm">FastVLM</a>, <a href="https://github.com/apple/ml-mobileclip">MobileCLIP</a>, <a href="https://github.com/DepthAnything/Depth-Anything-V2">Depth Anything</a>, <a href="https://github.com/Peterande/D-FINE">D-FINE</a>, <a href="https://github.com/ml-explore/mlx-swift">MLX</a> and <a href="https://github.com/huggingface/swift-transformers">swift-transformers</a>.</p>
+<p>Eleven music tracks are built in, all <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>, and you can use your own.</p>
+</div>
+<div>
+<h3>Licenses</h3>
+<p>The aftermovies you make are yours. Use them any way you like.</p>
+<p>The code is free, source available: <a href="https://github.com/artaxdj-bit/Aftermovie/blob/main/LICENSE">MIT License with the Commons Clause</a>. You can use, change and share it, but not sell it. Keep the author’s name and the license in every copy.</p>
+<p>Apple allows <a href="https://github.com/apple/ml-fastvlm/blob/main/LICENSE_MODEL">FastVLM</a> and <a href="https://github.com/apple/ml-mobileclip/blob/main/LICENSE_MODELS">MobileCLIP</a> to be used only for non-commercial scientific research and academic development. The app downloads them on first launch, and you are responsible for following their licenses.</p>
+</div>
+</div>
+<details>
+<summary>Photo credits</summary>
+<p>The photos in the screenshots are by people who shared them under <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>. They were resized, and some were cropped.</p>
+<ul>
+<li><a href="https://www.flickr.com/photos/adrianofarina/16967391846/">Inle Lake</a> by Adriano Farina</li>
+<li><a href="https://www.flickr.com/photos/59650561@N08/5452267638">Oludeniz from a paraglider</a> by Shardalow</li>
+<li><a href="https://www.flickr.com/photos/snazzy54/3146657844">Aitutaki lazing, Cook Islands</a> by Mitchell Hall</li>
+<li><a href="https://www.flickr.com/photos/toddneville/3497407627">0174</a> by ToddonFlickr</li>
+<li><a href="https://www.flickr.com/photos/pmuellr/2160102974">376491-R1-012-4A_006.jpg</a> by Patrick Mueller</li>
+<li><a href="https://www.flickr.com/photos/eovemar/6268859286">Breakfast with @fovemar @bjornjeffery @miriamolsson</a> by Emil Ovemar</li>
+<li><a href="https://www.flickr.com/photos/rjn-photography/179418706">The long drive to Val d&#x27;Or</a> by Ross Norstrom</li>
+<li><a href="https://www.flickr.com/photos/97136444@N08/8968985359">5 people boards</a> by sharingartist</li>
+<li><a href="https://www.flickr.com/photos/hoges25/4100785588/">View From the Plane Window</a> by hoges25</li>
+<li><a href="https://www.flickr.com/photos/60312252@N00/637883682">家家戶戶都有圓盤子！！</a> by pigheadskin</li>
+<li><a href="https://www.flickr.com/photos/simonsimages/15371504642">I9130608a</a> by simonsimages</li>
+<li><a href="https://www.flickr.com/photos/39891373@N07/3666267194">Scuba diving Indonesia - Bali - Komodo - Bunaken 2008</a> by Ilse Reijs and Jan-Noud Hutten</li>
+<li><a href="https://www.flickr.com/photos/techdavetv/9590181443">Sunshine and cones - Brilliant day had at Ayr #sun #icecream #sunnyscotland #ayr #beach #scotland #cone #99 #flake</a> by TechDaveStudios</li>
+<li><a href="https://www.flickr.com/photos/86016932@N05/7889213266">mong7</a> by Périmony</li>
+<li><a href="https://www.flickr.com/photos/jaykayess/6709518981">_IGP7346.jpg</a> by Justin Kerr Sheckler</li>
+<li><a href="https://www.flickr.com/photos/shurav/4760244696">Bali, Munduk Moding Plantation</a> by Shura</li>
+<li><a href="https://www.flickr.com/photos/15032014@N06/2886370407">Peyto Lake</a> by masatoshi_</li>
+<li><a href="https://www.flickr.com/photos/pavdw/4066823570">Mercato di San Lorenzo</a> by Paul VanDerWerf</li>
+<li><a href="https://www.flickr.com/photos/cdpm/8909532265">Rheidol Falls</a> by Charles D P Miller</li>
+<li><a href="https://www.flickr.com/photos/12659020@N04/1319147043">P1080925</a> by Jon Spencer</li>
+<li><a href="https://www.flickr.com/photos/underpants/7040618735">Untitled</a> by Jason Rosenberg</li>
+<li><a href="https://www.flickr.com/photos/douglaspimentel/15979335792">Amanda + Renan = Pietro (07)</a> by Douglas Pimentel</li>
+<li><a href="https://www.flickr.com/photos/loimere/175485892">Boats</a> by Derek Hatfield</li>
+<li><a href="https://www.flickr.com/photos/gogri/7927333264">Glacier Point, Yosemite National Park</a> by Nimish Gogri</li>
+<li><a href="https://www.flickr.com/photos/banditapple/14923166402">Kool ade time</a> by Arnie Kim</li>
+<li><a href="https://www.flickr.com/photos/randa/4416121700">Nevada Highway</a> by Rick Cooper</li>
+<li><a href="https://www.flickr.com/photos/thomasrousing/15545118213">New Years fireworks at Cityhall square #1</a> by Thomas Rousing</li>
+<li><a href="https://www.flickr.com/photos/allys_scotland/3893772054">Inversnaid - Loch Lomond</a> by Alan Weir</li>
+</ul>
+</details>
+<p class="end">© 2026 artaxdj</p>
+</footer>
+</body>
+</html>

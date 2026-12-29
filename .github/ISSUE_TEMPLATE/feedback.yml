@@ -1,0 +1,23 @@
+name: Feedback
+description: Tell me how it went
+body:
+  - type: markdown
+    attributes:
+      value: "Thank you for trying Aftermovie. **Please don't attach private photos or videos**: everyone can see what you post here."
+  - type: input
+    id: mac
+    attributes:
+      label: Your Mac and its memory
+      description: "Apple menu → About This Mac"
+      placeholder: "MacBook Pro M4 Pro, 24 GB"
+    validations:
+      required: true
+  - type: textarea
+    id: liked
+    attributes:
+      label: What did you like?
+  - type: textarea
+    id: stuck
+    attributes:
+      label: Where did you get stuck?
+      description: "What you did, and what you saw on the screen"

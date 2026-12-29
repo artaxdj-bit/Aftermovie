@@ -1,0 +1,587 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "" : {
+
+    },
+    "[Page](%@) · [License](%@)" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "[Page](%1$@) · [License](%2$@)"
+          }
+        }
+      }
+    },
+    "%@ GB downloaded" : {
+
+    },
+    "%@ GB to download" : {
+
+    },
+    "%@ of %@ GB" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@ of %2$@ GB"
+          }
+        }
+      }
+    },
+    "%@ of %@ GB. About %lld hours left" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@ of %2$@ GB. About %3$lld hours left"
+          }
+        }
+      }
+    },
+    "%@ of %@ GB. About %lld minutes left" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@ of %2$@ GB. About %3$lld minutes left"
+          }
+        }
+      }
+    },
+    "%@ of %@ GB. Checking the files" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@ of %2$@ GB. Checking the files"
+          }
+        }
+      }
+    },
+    "%@ of %@ GB. Less than a minute left" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@ of %2$@ GB. Less than a minute left"
+          }
+        }
+      }
+    },
+    "%@ of %@ GB. Waiting for the connection" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@ of %2$@ GB. Waiting for the connection"
+          }
+        }
+      }
+    },
+    "%@ of %@ GB. Waiting for the server" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@ of %2$@ GB. Waiting for the server"
+          }
+        }
+      }
+    },
+    "%@ style" : {
+
+    },
+    "%@, comes up with the movie" : {
+
+    },
+    "%@, looks at your photos" : {
+
+    },
+    "%@, tells the scenes apart" : {
+
+    },
+    "%@…" : {
+
+    },
+    "A birthday party, 20 seconds" : {
+
+    },
+    "A calm pace, like a film" : {
+
+    },
+    "A file came damaged" : {
+
+    },
+    "A flash, and the moment freezes" : {
+
+    },
+    "A movie needs at least three shots" : {
+
+    },
+    "A whole folder works too" : {
+
+    },
+    "Add" : {
+
+    },
+    "Add Photos and Videos…" : {
+
+    },
+    "Adding files" : {
+
+    },
+    "Aftermovie" : {
+
+    },
+    "Aftermovie makes your movies right on this Mac, so your photos never leave it. To do that, it downloads its models once." : {
+
+    },
+    "All Earlier Movies…" : {
+
+    },
+    "All set" : {
+
+    },
+    "All set, tell me what you want" : {
+
+    },
+    "Almost done" : {
+
+    },
+    "Auto" : {
+
+    },
+    "By downloading, you accept the %@" : {
+
+    },
+    "Choose files" : {
+
+    },
+    "Choose Model Folder…" : {
+
+    },
+    "Choose Music Folder…" : {
+
+    },
+    "Close" : {
+
+    },
+    "Coming up with a story" : {
+
+    },
+    "Create" : {
+
+    },
+    "Describe a new movie" : {
+
+    },
+    "Describe your movie" : {
+
+    },
+    "Done" : {
+
+    },
+    "Done! Want another movie? Describe it" : {
+
+    },
+    "Download" : {
+
+    },
+    "Download paused" : {
+
+    },
+    "Downloaded models" : {
+
+    },
+    "Downloading" : {
+
+    },
+    "Drop your photos and videos" : {
+
+    },
+    "Drop your photos and videos first" : {
+
+    },
+    "Everything is on your Mac. You can work without the internet now." : {
+
+    },
+    "Fast cuts on the beat" : {
+
+    },
+    "Finish the setup first" : {
+
+    },
+    "First launch" : {
+
+    },
+    "Free up %@ GB on this Mac and try again." : {
+
+    },
+    "Going with %@" : {
+
+    },
+    "I cannot use %@ in a movie. Remove it and try again" : {
+
+    },
+    "I could not look through your photos. Tell me what movie you want and I will try again" : {
+
+    },
+    "I could not move everything to the Trash" : {
+
+    },
+    "I could not open these files" : {
+
+    },
+    "I could not open this folder" : {
+
+    },
+    "I could not remove this shot" : {
+
+    },
+    "I could not save the movie here" : {
+
+    },
+    "I could not use this track" : {
+
+    },
+    "I found no moment for a movie in these videos. Add photos or other videos and try again" : {
+
+    },
+    "I have no music. Drop a track here, or choose a music folder in the Aftermovie menu" : {
+
+    },
+    "I will start as soon as I have seen everything" : {
+
+    },
+    "I will use “%@” in the next movie" : {
+
+    },
+    "Inside the app" : {
+
+    },
+    "It came damaged twice in a row. Check your internet connection and try again. Everything else is kept." : {
+
+    },
+    "It came out at %@ instead of %@, to end with the music" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "It came out at %1$@ instead of %2$@, to end with the music"
+          }
+        }
+      }
+    },
+    "It came out at %@ instead of %@: my movies are up to %@ long" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "It came out at %1$@ instead of %2$@: my movies are up to %3$@ long"
+          }
+        }
+      }
+    },
+    "It came out at %@ instead of %@: the track is too short" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "It came out at %1$@ instead of %2$@: the track is too short"
+          }
+        }
+      }
+    },
+    "It came out at %@ instead of %@: there are not enough photos and videos" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "It came out at %1$@ instead of %2$@: there are not enough photos and videos"
+          }
+        }
+      }
+    },
+    "It came out shorter than you asked: %@ instead of %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "It came out shorter than you asked: %1$@ instead of %2$@"
+          }
+        }
+      }
+    },
+    "Left out %lld files until you connect their disk" : {
+
+    },
+    "Left out until you connect their disk: %@" : {
+
+    },
+    "Let go" : {
+
+    },
+    "Let go to add" : {
+
+    },
+    "Licenses" : {
+
+    },
+    "Looking through your photos" : {
+
+    },
+    "Looking through your photos. Tell me meanwhile, what movie do you want?" : {
+
+    },
+    "Make it again with this music" : {
+
+    },
+    "model licenses" : {
+
+    },
+    "Move “%@” to the Trash?" : {
+
+    },
+    "Move %lld earlier movies to the Trash?" : {
+
+    },
+    "Move to Trash" : {
+
+    },
+    "Moved to the Trash" : {
+
+    },
+    "Movie" : {
+
+    },
+    "Music" : {
+
+    },
+    "New movie" : {
+
+    },
+    "New Movie" : {
+
+    },
+    "New photos! I will look through them and start this movie over" : {
+
+    },
+    "No internet connection" : {
+
+    },
+    "No photos or videos here" : {
+
+    },
+    "Not enough space" : {
+
+    },
+    "Open Recent" : {
+
+    },
+    "Page" : {
+
+    },
+    "Pause" : {
+
+    },
+    "Photos" : {
+
+    },
+    "Picks a style from your words" : {
+
+    },
+    "Play" : {
+
+    },
+    "Playhead" : {
+
+    },
+    "Putting shots together" : {
+
+    },
+    "Remove" : {
+
+    },
+    "Remove shot" : {
+
+    },
+    "Remove track" : {
+
+    },
+    "Removed. The file itself is untouched" : {
+
+    },
+    "Resume" : {
+
+    },
+    "Save" : {
+
+    },
+    "Save Movie…" : {
+
+    },
+    "Saved" : {
+
+    },
+    "Send" : {
+
+    },
+    "Set up Aftermovie" : {
+
+    },
+    "Several photos on screen" : {
+
+    },
+    "Share" : {
+
+    },
+    "Shot removed" : {
+
+    },
+    "Shots melt into each other" : {
+
+    },
+    "Skipped %lld files I could not open" : {
+
+    },
+    "Skipped %lld files that are no longer on this Mac" : {
+
+    },
+    "Skipped, could not open: %@" : {
+
+    },
+    "Skipped, no longer on this Mac: %@" : {
+
+    },
+    "Slow and romantic, 30 seconds" : {
+
+    },
+    "Slow, about the two of us" : {
+
+    },
+    "Start" : {
+
+    },
+    "Still offline" : {
+
+    },
+    "Stop" : {
+
+    },
+    "Stopped. Tell me what movie you want" : {
+
+    },
+    "Style" : {
+
+    },
+    "Surprise me" : {
+
+    },
+    "Syncing to the music" : {
+
+    },
+    "The files are not available" : {
+
+    },
+    "The models are not in this folder" : {
+
+    },
+    "The photos of this movie are not on this Mac" : {
+
+    },
+    "The photos of this movie are not on this Mac. You can watch it and save it, but not make another one" : {
+
+    },
+    "The server is not responding" : {
+
+    },
+    "The server refuses to give them. Try again later or get a newer version of Aftermovie. What is already downloaded is kept." : {
+
+    },
+    "The story of our trip" : {
+
+    },
+    "These photos are already here" : {
+
+    },
+    "These photos are not on this Mac any more. If they are on a disk, connect it and try again" : {
+
+    },
+    "This is too long for me: %lld characters. I can read up to %lld" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "This is too long for me: %1$lld characters. I can read up to %2$lld"
+          }
+        }
+      }
+    },
+    "This is too much for one movie. Remove some photos and videos and try again" : {
+
+    },
+    "This Mac has %lld GB of memory. Movies need 24 GB: they may be slow here or not work at all." : {
+
+    },
+    "This Mac is almost out of space. Free up 2 GB, then tell me what movie you want" : {
+
+    },
+    "This movie did not work out. Try once more or describe it differently" : {
+
+    },
+    "To remove a shot, stop on it and press Remove shot" : {
+
+    },
+    "Too many for one movie. I can take up to %lld photos and videos" : {
+
+    },
+    "Try Again" : {
+
+    },
+    "Undo" : {
+
+    },
+    "Upbeat, 15 seconds" : {
+
+    },
+    "Use Built-In Music" : {
+
+    },
+    "View photo" : {
+
+    },
+    "View video" : {
+
+    },
+    "Wait until the movie is done" : {
+
+    },
+    "Waiting for photos and videos" : {
+
+    },
+    "What is already downloaded is kept." : {
+
+    },
+    "What is already downloaded is kept. The download continues by itself when the server answers." : {
+
+    },
+    "What is already downloaded is kept. The download continues by itself when you are back online." : {
+
+    },
+    "What is downloaded" : {
+
+    },
+    "You only do this once. If you quit, the download continues where it stopped." : {
+
+    },
+    "Your movie is ready" : {
+
+    },
+    "Your photos and videos and the movies you saved stay where they are." : {
+
+    }
+  },
+  "version" : "1.0"
+}
