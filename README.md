@@ -13,7 +13,7 @@
 
 **Turn photos and videos from your party, vacation or concert into a short aftermovie.**
 
-An aftermovie is a short video of the best moments, cut to music. Drop in your files, say what you want in your own words, and the app picks the shots and puts them together. Music is built in, or use any track of your own. Everything runs on your Mac.
+Drop in your files, say what you want in your own words, and the app picks the best moments and cuts them to music. Music is built in, or use any track of your own. Everything runs on your Mac.
 
 I had ideas I couldn't build on my own, and that always bothered me. With the help of AI, Claude and ChatGPT, I can finally make them real. For years I have used things people built and shared here for free. This is my way of giving something back.
 
