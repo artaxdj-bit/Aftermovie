@@ -42,7 +42,7 @@ No, only on Macs with Apple silicon.
 
 ### Why does it download 13.8 GB?
 
-These are the models that look at your photos and plan the movie. They run on your Mac instead of a server, so they have to be on your disk. Keep about 16 GB free.
+These are the models that look at your photos and plan the movie. They run on your Mac, not on a server. Keep about 16 GB free.
 
 ### The download stopped
 
@@ -62,11 +62,11 @@ If some photos are only in iCloud, or something doesn't arrive, export them firs
 
 ### How long does it take?
 
-A couple of minutes for a small folder. On my MacBook Pro with M4 Pro and 24 GB of memory, 46 files (36 photos and 10 videos) took 53 seconds to look through, and a 48-second movie took 45 seconds more. More files and longer videos take longer. A second movie from the same files skips the first part.
+A couple of minutes for a small folder. On my MacBook Pro with M4 Pro and 24 GB of memory, 46 files (36 photos and 10 videos) took 53 seconds to look through, and a 48-second movie took 45 seconds more. A second movie from the same files skips the first part.
 
 ### The movie is shorter than I asked
 
-Usually there were not enough good shots for that length. Add more photos and videos, or ask for a shorter movie.
+Usually there were not enough good shots for that length. Add more photos and videos and ask again.
 
 ### It didn't use my video, or a photo I like
 
@@ -82,11 +82,11 @@ No, the movie has only music.
 
 ### Can I get a movie in higher quality than 720p, or in HDR?
 
-Not yet. Movies are 720p at 30 fps for now. You can add HDR videos, but the movie comes out in standard range. Higher quality and HDR are coming.
+Not yet, both are coming. For now movies are 720p at 30 fps. You can add HDR videos, but the movie comes out in standard range.
 
 ### Can I use my own music?
 
-Yes, any track you like. There are also eleven built-in tracks, and Aftermovie can choose one for you. If you plan to post the movie, check that you have the right to use the track.
+Yes. If you plan to post the movie, check that you have the right to use the track.
 
 ## Licenses
 

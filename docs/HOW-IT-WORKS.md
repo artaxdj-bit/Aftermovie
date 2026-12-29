@@ -1,6 +1,6 @@
 # How Aftermovie works
 
-A short guide for people who want to read or change the code. The app turns photos and videos from a trip or a party into a short aftermovie. It is one macOS app, written in Swift 6 with SwiftUI. Everything it does with your photos, videos and requests happens on the Mac.
+A short guide for people who want to read or change the code. The app turns photos and videos from a trip or a party into a short aftermovie. It is one macOS app, written in Swift 6 with SwiftUI.
 
 The main idea: **Gemma decides what goes into the aftermovie. Swift decides how it is cut and how long each shot lasts.** Gemma never sees the pictures and never writes timings. It reads short text descriptions and answers with a list of shots, scenes and a style.
 
@@ -70,8 +70,8 @@ Every aftermovie is saved as a new version with its plan, and earlier versions a
 - `captions` and `scenes` are tied to their file formats: the code that runs them is in `MediaAnalysis/FastVLM/` and `MediaAnalysis/MobileCLIPS2/`. A new version of the same model needs only the new entry; a different model needs new code there.
 - D-FINE and Depth Anything come inside the app, in `Resources/`.
 
-After changing a model, make a few aftermovies and compare them. Different captions or a different Gemma give different aftermovies, even with the same code.
+Where each model comes from, its version and license are in [Models](MODEL_MANIFEST.md).
 
 ## Network
 
-`Application/ModelDownload.swift` is the only file that makes network requests. It downloads the models from Hugging Face and checks every file. Links, such as those to the licenses, open in your browser.
+`Application/ModelDownload.swift` is the only file that makes network requests. It downloads the models from Hugging Face and checks every file.

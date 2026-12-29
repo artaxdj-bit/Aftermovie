@@ -89,7 +89,7 @@ All built-in tracks are [CC0 1.0](https://creativecommons.org/publicdomain/zero/
 
 Small models look at every photo and video and describe what is in them. Gemma reads those descriptions and your request, then decides what goes into the aftermovie and in what order. Aftermovie does the editing: it sets the length of each shot, places the cuts to the music, and renders the video.
 
-All of it happens on your Mac. Your photos and videos are not uploaded anywhere.
+Your photos and videos are not uploaded anywhere.
 
 If you want to read the code, start with [How Aftermovie works](docs/HOW-IT-WORKS.md).
 
@@ -106,11 +106,11 @@ I had ideas I couldn't build on my own, and that always bothered me. With the he
 
 ## Thank you
 
-Aftermovie stands on the work of these teams:
+To the teams behind these projects:
 
 | Project | What it does here | License |
 |---|---|---|
-| [Gemma 4 12B](https://huggingface.co/google/gemma-4-12B-it) | Comes up with the aftermovie | [Apache 2.0](https://ai.google.dev/gemma/docs/gemma_4_license) |
+| [Gemma 4 12B](https://huggingface.co/google/gemma-4-12B-it) | Chooses the shots, their order and the style | [Apache 2.0](https://ai.google.dev/gemma/docs/gemma_4_license) |
 | [FastVLM 0.5B](https://github.com/apple/ml-fastvlm) | Describes your photos and videos | [Apple ML Research Model License](https://github.com/apple/ml-fastvlm/blob/main/LICENSE_MODEL) |
 | [MobileCLIP-S2](https://github.com/apple/ml-mobileclip) | Recognizes scenes and types of shots | [Apple ML Research Model License](https://github.com/apple/ml-mobileclip/blob/main/LICENSE_MODELS) |
 | [Depth Anything V2 Small](https://github.com/DepthAnything/Depth-Anything-V2) | Estimates depth | [Apache 2.0](https://github.com/DepthAnything/Depth-Anything-V2/blob/main/LICENSE) |
@@ -118,7 +118,7 @@ Aftermovie stands on the work of these teams:
 | [MLX Swift](https://github.com/ml-explore/mlx-swift) and [MLX Swift LM](https://github.com/ml-explore/mlx-swift-lm) | Run Gemma on your Mac | [MIT](https://github.com/ml-explore/mlx-swift/blob/main/LICENSE) |
 | [swift-transformers](https://github.com/huggingface/swift-transformers) | Prepares text for the models | [Apache 2.0](https://github.com/huggingface/swift-transformers/blob/main/LICENSE) |
 
-The photos in the screenshots are by people who shared them under [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/): [photo credits](docs/CREDITS.md).
+The photos in the app and the screenshots are under [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/): [photo credits](docs/CREDITS.md).
 
 **FastVLM and MobileCLIP:** Apple allows these models to be used only for non-commercial scientific research and academic development. Commercial use, product development, and use in any commercial product or service are not allowed. They are not included in this repository or in the DMG: the app downloads them on first launch, and you are responsible for following their licenses. Aftermovie uses a modified community version of FastVLM: [fastvlm-0.5b-captions](https://huggingface.co/riddhimanrana/fastvlm-0.5b-captions).
 
