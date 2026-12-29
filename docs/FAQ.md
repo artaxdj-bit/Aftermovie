@@ -1,7 +1,5 @@
 # Questions and problems
 
-Aftermovie turns your photos and videos into a short aftermovie: the best moments of a trip, a party or a holiday, cut to music.
-
 ## Installing
 
 ### macOS says it can't open Aftermovie
@@ -20,7 +18,7 @@ It stays there for about an hour after you try to open the app. Open Aftermovie 
 
 ### Why is it not notarized?
 
-Notarization needs a paid Apple Developer membership, and Aftermovie is a free project. macOS is right to warn you: Apple has not checked this app. The code is in this repository, so you can read what it does. Download Aftermovie only from the Releases page here.
+Notarization needs a paid Apple Developer membership, and Aftermovie is a free project. The code is in this repository, so you can read what it does. Download Aftermovie only from the Releases page here.
 
 ### macOS says the app is damaged
 

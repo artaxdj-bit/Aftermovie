@@ -1,6 +1,6 @@
 # How Aftermovie works
 
-A short guide for people who want to read or change the code. The app turns photos and videos from a trip or a party into an aftermovie: a short video cut to music. It is one macOS app, written in Swift 6 with SwiftUI. Everything it does with your photos, videos and requests happens on the Mac.
+A short guide for people who want to read or change the code. The app turns photos and videos from a trip or a party into a short aftermovie. It is one macOS app, written in Swift 6 with SwiftUI. Everything it does with your photos, videos and requests happens on the Mac.
 
 The main idea: **Gemma decides what goes into the aftermovie. Swift decides how it is cut and how long each shot lasts.** Gemma never sees the pictures and never writes timings. It reads short text descriptions and answers with a list of shots, scenes and a style.
 

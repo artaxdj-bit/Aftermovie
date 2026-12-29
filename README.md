@@ -53,7 +53,7 @@ On the first launch Aftermovie downloads its models, 13.8 GB in total. You can p
 
 It takes a couple of minutes. On my MacBook Pro with M4 Pro and 24 GB of memory, Aftermovie looked through 46 files (36 photos and 10 videos) in 53 seconds and made a 48-second aftermovie in 45 seconds more.
 
-Your original files are never changed. If the aftermovie comes out shorter than you asked, the app tells you.
+Your original files are never changed.
 
 ## Styles
 
